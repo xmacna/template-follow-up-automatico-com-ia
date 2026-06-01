@@ -1,0 +1,5 @@
+title: Template follow-up automatico com IA
+description: Workflow n8n e especificacao Make para decidir cadencia de follow-up com IA, sem disparo real na versao publica.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
